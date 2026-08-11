@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "_note": [
+    "Provenance for vendored skills.",
+    "  skills[]     upstream-tracked; a sync may update these.",
+    "  forked[]     adapted locally; untracked so a sync cannot clobber them.",
+    "  firstParty[] this repo's own; never vendored.",
+    "computedHash null means the entry was added by hand and needs a re-lock before the",
+    "vendoring tool can verify it."
+  ],
+  "skills": {
+    "caveman": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/caveman/SKILL.md",
+      "computedHash": "934433479903febc585bf6deb5f0cebc63137e3f86b7babe0aab1ecb94d6d7a4"
+    },
+    "design-an-interface": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/deprecated/design-an-interface/SKILL.md",
+      "computedHash": "885b05367fb1cf61a1e27e0d50f14d2502a05c1fa276c6e9ea050ce6a90e7095"
+    },
+    "diagnose": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/diagnose/SKILL.md",
+      "computedHash": "15939a26f86edec2d4862042b8564e5a062cb81d04e047a0cea6305c8830b5f5"
+    },
+    "git-guardrails-claude-code": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "computedHash": "53a1de29d2b76481202608376fa4a20a8bd7e65b0b8a907a8c9578e629cf313f"
+    },
+    "grilling": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": null,
+      "computedHash": null,
+      "status": "needs-relock"
+    },
+    "handoff": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/handoff/SKILL.md",
+      "computedHash": "1a78d774f8a59db5daa6e65e20a6596872fa8cde769f9a6e3a09b678dd5ae8cc"
+    },
+    "improve-codebase-architecture": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
+      "computedHash": "ef32aea0a8fab9b365ff9e08a95f8d353e20ca21ea46ec2e73587c86dd341351"
+    },
+    "prototype": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": null,
+      "computedHash": null,
+      "status": "needs-relock"
+    },
+    "request-refactor-plan": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/deprecated/request-refactor-plan/SKILL.md",
+      "computedHash": "176cf1d0c4dc4fc4d958c4bc4ed67f222f2656bda2f3f15e3a3e98b2e5edaf2f"
+    },
+    "research": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": null,
+      "computedHash": null,
+      "status": "needs-relock"
+    },
+    "tdd": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "computedHash": "15a7b5e36383ebadb2dec5e586679e55e9663d292da418926b8da6fc0ef27d84"
+    },
+    "teach": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/in-progress/teach/SKILL.md",
+      "computedHash": "426bc2c8bf0d3e1ca4647f0b6855453535bdccc5a5a5f9a4f853670d716354dc"
+    },
+    "triage": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/triage/SKILL.md",
+      "computedHash": "2b6efb6da12d92551772fcc04acf331f4e0e6f7bd9d4cb23ce0b301e0b128feb"
+    },
+    "wayfinder": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": null,
+      "computedHash": null,
+      "status": "needs-relock"
+    },
+    "zoom-out": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/zoom-out/SKILL.md",
+      "computedHash": "8357aeaece3b709c442eab67e64b86844e05e2f1ea95b109565eba50b6def36e"
+    }
+  },
+  "firstParty": {
+    "_note": "This repo's own workflow skills. Not vendored; never overwrite from upstream.",
+    "skills": [
+      "commit-proposal",
+      "epic-init",
+      "harness-init",
+      "story-authoring",
+      "story-impl",
+      "story-review",
+      "worktree"
+    ]
+  },
+  "forked": {
+    "_note": "Vendored upstream, then adapted for this harness. Deliberately NOT tracked in 'skills' so a skills sync cannot overwrite the adaptations. Re-check these by hand against upstream.",
+    "skills": {
+      "domain-modeling": {
+        "origin": "mattpocock/skills",
+        "adaptation": "ADR root repointed from docs/adr/ to docs/decisions/"
+      },
+      "grill-with-docs": {
+        "origin": "mattpocock/skills",
+        "adaptation": "ADR root repointed from docs/adr/ to docs/decisions/"
+      },
+      "setup-matt-pocock-skills": {
+        "origin": "mattpocock/skills",
+        "adaptation": "added an 'already configured' preamble for this harness"
+      },
+      "to-spec": {
+        "origin": "mattpocock/skills",
+        "adaptation": "publishes to the requirements root (harness.config.md \u00a75), not .scratch/"
+      }
+    }
+  },
+  "removed": {
+    "_note": "Deliberately removed from this harness. Listed so a sync does not silently reintroduce them, and so they can be re-vendored if the decision is reversed.",
+    "skills": {
+      "grill-me": {
+        "source": "mattpocock/skills",
+        "sourceType": "github",
+        "skillPath": "skills/productivity/grill-me/SKILL.md",
+        "reason": "Superseded by the two start flows: /grill-with-docs (light) and /wayfinder (big, which drives /grilling + /domain-modeling)."
+      },
+      "impeccable": {
+        "source": "pbakaus/impeccable",
+        "sourceType": "github",
+        "skillPath": ".agents/skills/impeccable/SKILL.md",
+        "upstreamCommit": "ae5e95101a6979e7f7973a4ff57680b3c7adc1ec",
+        "upstreamVersion": "4.0.4",
+        "license": "Apache-2.0",
+        "reason": "Bundled design skills dropped. UI work is ordinary engineering work here — it follows the React conventions in docs/guides/coding-standards.md and rides the story spine, with /prototype for direction-finding."
+      },
+      "taste-skill": {
+        "source": "Leonxlnx/taste-skill",
+        "sourceType": "github",
+        "skillPath": "skills/taste-skill/SKILL.md",
+        "upstreamCommit": "e988add20dab0fa97d7a76781c48961c8184288e",
+        "license": "MIT",
+        "reason": "Dropped alongside impeccable. Landing-page/marketing generation is out of scope for this harness."
+      },
+      "playwright-cli": {
+        "source": null,
+        "sourceType": null,
+        "skillPath": null,
+        "reason": "Dropped. Browser validation now runs through the project's own E2E command in harness.config.md §3 rather than a bundled skill.",
+        "_note": "Upstream source was never recorded — identify it before re-vendoring."
+      }
+    }
+  }
+}

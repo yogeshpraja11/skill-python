@@ -1,0 +1,47 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Per-developer agent state — never commit
+.claude/settings.local.json
+.claude/quality-gate.local.sh
+.claude/session-state/
+.claude/agent-memory/
+.scratch/
+
+# Local tooling
+.codegraph/
+*.db
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Python / Django
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite3
+/api/staticfiles/
+/api/media/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# JavaScript / React
+node_modules/
+dist/
+build/
+coverage/
+*.local
+.vite/
+
+# Generated API contract & client — regenerate, never hand-edit.
+# Uncomment if you generate at build time rather than committing the output.
+# schema.yml
+# web/src/**/__generated__/
